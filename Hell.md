@@ -1,4 +1,4 @@
-Welcome to the hello-world wiki!
+Welcome to the hell-o-world wiki!
 # This is a test wiki.
 I'd like to know what hell [hell](https://en.wikipedia.org/wiki/Hell) looks like.
 * Is it **cosy**?
